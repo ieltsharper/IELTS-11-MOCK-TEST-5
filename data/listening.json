@@ -1,0 +1,163 @@
+{
+ "parts": [
+  {
+   "n": 1,
+   "title": "",
+   "audio": "audio/part1.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 1,
+     "to": 10,
+     "head": "Questions 1–10",
+     "instr": [
+      "Complete the table below.",
+      "Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>Notes on A Part-time Society</strong></p><p>Example</p><p>Name of society: Leighton</p><p>Location: [[1]] house</p><p>Want: [[2]] actors and singers (no experience required)</p><p>Transportation: shuttle services (need someone who is able to [[3]] )</p><p>Meeting time: 6:00-8:00pm every [[4]]</p><p>Close time: during [[5]]</p><p class=\"n-h\"><strong>Membership fee (including [[6]] )</strong></p><ul><li>£40 for employed members (under 30 years of age)</li><li>£ 60 for employed members (30-60 years of age)</li><li>£ [[7]] for retired or unemployed members (over 60 years of age)</li></ul><p class=\"n-h\"><strong>Minimum joining age</strong></p><ul><li>[[8]]</li></ul><p class=\"n-h\"><strong>Most members are</strong></p><ul><li>friendly</li><li>fond of culture and music</li><li>[[9]] authors looking for new experiences to write about in their books</li></ul><p class=\"n-h\"><strong>Charity</strong></p><p>The children’s [[10]] will get the money raised by the annual dinner.</p>"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "",
+   "audio": "audio/part2.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 11,
+     "to": 15,
+     "head": "Questions 11–15",
+     "instr": [
+      "Complete the notes below. Write <strong>NO MORE THAN THREE WORDS</strong> and/or A NUMBER for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>Green Home</strong></p><div class=\"tablewrap\"><table class=\"qtable\"><tr><td>Three sections available:</td><td></td></tr><tr><td>[[11]] groceries</td><td></td></tr><tr><td>Baking Potatoes (Kg) Six [[12]]</td><td>£1.57<br>£0.60</td></tr></table></div><p class=\"n-h\"><strong>Organic Food</strong></p><div class=\"tablewrap\"><table class=\"qtable\"><tr><td>Organic courgettes Brussels sprouts</td><td>£2.09<br>[[13]]</td></tr></table></div><p>Fair Trade Products - [[14]] is destined to the farmers in developing countries</p><p class=\"n-h\"><strong>Laundry Care</strong></p><p>You can get a crystal rain &amp; white lily washing powder if you buy two bottles of [[15]] softener.</p>"
+    },
+    {
+     "type": "multi",
+     "from": 16,
+     "to": 17,
+     "head": "Questions 16 and 17",
+     "instr": [
+      "Circle <strong>TWO</strong> letters A-F."
+     ],
+     "prompt": "Which TWO of the following are own-label products?",
+     "options": {
+      "A": "washing powder",
+      "B": "degreaser",
+      "C": "plughole",
+      "D": "washing-up liquid",
+      "E": "oven cleaner",
+      "F": "sink cleaner"
+     }
+    },
+    {
+     "type": "multi",
+     "from": 18,
+     "to": 19,
+     "head": "Questions 18 and 19",
+     "instr": [
+      "Circle <strong>TWO</strong> letters A-F."
+     ],
+     "prompt": "Which TWO of the following are given for free in the kitchenware aisle?",
+     "options": {
+      "A": "saucepan with glass lid",
+      "B": "stainless steel peeler",
+      "C": "sandwich tin",
+      "D": "apron and oven glove",
+      "E": "aluminium foil",
+      "F": "12 cup deep bun tray"
+     }
+    },
+    {
+     "type": "html",
+     "from": 20,
+     "to": 20,
+     "head": "Question 20",
+     "instr": [
+      "Complete the sentence below.",
+      "Write <strong>NO MORE THAN THREE WORDS</strong> for your answer."
+     ],
+     "html": "<p>You can get a free corkscrew if you buy a [[20]]</p>"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "",
+   "audio": "audio/part3.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 21,
+     "to": 26,
+     "head": "Questions 21–26",
+     "instr": [
+      "Complete the table below",
+      "Write <strong>NO MORE THAN ONE WORD AND/OR A NUMBER</strong> in each gap"
+     ],
+     "html": "<div class=\"tablewrap\"><table class=\"qtable\"><tr><th>Experiment number</th><th>Experiment</th><th>Purpose</th></tr><tr><td>Experiment 1</td><td>[[21]] and a table</td><td>To show how things move on a cushion of air</td></tr><tr><td>Experiment 2</td><td>Lots of paperclips</td><td>To show why we need standard unit of [[22]]</td></tr><tr><td>Experiment 3</td><td>[[23]] salt and a jar of water</td><td>To show how [[24]] grow</td></tr><tr><td>Experiment 4</td><td>Cardboard, colored pens and a [[25]]</td><td>To teach children about how [[26]] is made up</td></tr><tr><td>Experiment 5</td><td>A drill, an old record, a needle, paper, a bolt</td><td>To make a record player in order to learn about recording sound</td></tr></table></div>"
+    },
+    {
+     "type": "box",
+     "from": 27,
+     "to": 30,
+     "head": "Questions 27–30",
+     "instr": [
+      "What problems do the speakers identify for each experiment?",
+      "Match your answers <strong>A - H</strong> from the box next to questions 27 - 30",
+      "Experiment 4: <strong>F</strong> (given)"
+     ],
+     "boxTitle": "Problems",
+     "options": {
+      "A": "too messy",
+      "B": "too boring",
+      "C": "too difficult",
+      "D": "too much equipment",
+      "E": "too long",
+      "F": "too easy",
+      "G": "too noisy",
+      "H": "too dangerous"
+     },
+     "after": false,
+     "items": [
+      {
+       "n": 27,
+       "t": "Experiment 1"
+      },
+      {
+       "n": 28,
+       "t": "Experiment 2"
+      },
+      {
+       "n": 29,
+       "t": "Experiment 3"
+      },
+      {
+       "n": 30,
+       "t": "Experiment 5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "",
+   "audio": "audio/part4.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 31,
+     "to": 40,
+     "head": "Questions 31–40",
+     "instr": [
+      "Complete the notes below.",
+      "Write <strong>NO MORE THAN TWO WORDS</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>Rural Development</strong></p><p class=\"n-h\"><strong>The Berbers</strong></p><ul><li>lived in various countries in North Africa</li><li>were driven from their homes during the 12th century</li><li>began to lead a nomadic life, moving across [[31]] and mountains</li></ul><p class=\"n-h\"><strong>Different Berber Lifestyles</strong></p><ul><li>some Berbers, known as [[32]] nomads, moved twice a year</li><li>some Berbers were completely nomadic</li><li>some Berbers settled by oases, producing fruit, vegetables, and [[33]] to cook with</li><li>people and belongings were carried by [[34]]</li><li>settled Berbers lived in houses</li><li>nomadic Berbers used tents</li><li>settled communities organised themselves by holding regular meetings in the [[35]] of the village</li></ul><p class=\"n-h\"><strong>The Tuaregs</strong></p><ul><li>if goatskins were unavailable, tents were made from [[36]] or palm-leaf mats</li><li>Tuareg labourers were the descendants of [[37]]</li><li>adult men always wore a [[38]] veil</li><li>some Tuaregs moved to Burkina Faso with their [[39]]</li></ul><p class=\"n-h\"><strong>Tuaregs and Timbuktu</strong></p><ul><li>Timbuktu was settled by Tuaregs around 1000 years ago</li><li>the city built wealth on the salt and gold trades</li><li>some Tuaregs now work as [[40]] for the Mallian Department of Tourism</li></ul>"
+    }
+   ]
+  }
+ ]
+}
